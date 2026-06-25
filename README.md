@@ -22,8 +22,8 @@ and deep learning architectures.
 | File | Topic |
 |------|-------|
 | `perceptron.py` | Perceptron — Single Layer Neural Network |
-| `activation.py` | Activation Functions |
-| `loss.py` | Loss Functions |
-| `ann.py` | Artificial Neural Network (ANN) |
-| `cnn.py` | Convolutional Neural Network (CNN) |
-| `INTRO_TO_DL_BY_LEISHA.pptx` | Presentation — Introduction to Deep Learning |
+| `activationfunction.py` | Activation Functions |
+| `lossfunction.py` | Loss Functions |
+| `ANN.py` | Artificial Neural Network (ANN) |
+| `CNN.py` | Convolutional Neural Network (CNN) |
+| `INTRO TO DL BY LEISHA.pptx` | Presentation — Introduction to Deep Learning |
